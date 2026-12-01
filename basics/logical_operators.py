@@ -23,4 +23,6 @@ condition1 = True
 if not condition1 and condition2 or condition3:
     print("what is happening")
 
-print("logical operators priority:" , True or False and True or True or False)
+print("logical operators priority:" , False or True and True or False)
+print("logical operators priority:" , False or True and False or False)
+print("logical operators priority:" , True and False or False or False)
