@@ -75,10 +75,3 @@ for i in range(4):
 
 
 
-    num = 0
-
-print(type(num))
-
-for i in range(4):
-    num = num + (2 * i + 1)
-    print(f"the value of num is {num}")
